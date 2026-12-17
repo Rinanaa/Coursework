@@ -1,0 +1,6 @@
+# Python 3.9+ з tkinter
+# Встановлення: pip install -r requirements.txt
+# Запуск: python app.py
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
